@@ -17,7 +17,7 @@ vector can be replaced with custom linked list template if needed
 
 V.S. recommends 2nd approach, does not require a vector to do its job, can be used like
 ```c++    
-processData(readFile(filename), hash, bs1, bs2);  
+processLines(readFile(filename), hash, bs1, bs2);  
 ```
 However error checking will be simplified and reasons as to why the vector created by readFile() to be empty will be unknown without error throw.  
 
