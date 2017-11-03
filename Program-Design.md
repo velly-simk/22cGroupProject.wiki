@@ -4,4 +4,5 @@ Picture test:
 ![](https://github.com/velly-simk/22cGroupProject/blob/master/22cTeamProject_main_v1.jpg)
   
 Details :  
-[main()](https://github.com/velly-simk/22cGroupProject/wiki/main())
+[main()](https://github.com/velly-simk/22cGroupProject/wiki/main())  
+[readFile()](../wiki/readFile())
