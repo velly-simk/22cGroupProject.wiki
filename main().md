@@ -3,7 +3,7 @@ This page will discuss main()'s functionality.
 Main's job will be to organize overall program execution.  
 
 Big Picture:  
-- When the program is first executed, main() will read a default input file
+- When the program is first executed, main() will [readFile()](../wiki/readFile()) a default input file
   - we can do this later upon explicit request from user from a specified file, this would be the same method
 
 - main() will then process the read lines into the data storage structures
@@ -28,6 +28,7 @@ main() {
     readFile("defaultFile.txt", fileLines);  
 
     processLines(fileLines, hashtable, primary, secondary);  
+    // or processLines(readFile("defaultFile.txt"), hashtable, primary, secondary);
 
     mainMenu(hashtable, primary, secondary);  
 
