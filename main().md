@@ -3,13 +3,13 @@ This page will discuss main()'s functionality.
 Main's job will be to organize overall program execution.  
 
 Big Picture:  
-When the program is first executed, main will read a default input file
-- we can do this later upon explicit request from user from a specified file, this would be the same method
+-When the program is first executed, main will read a default input file
+-- we can do this later upon explicit request from user from a specified file, this would be the same method
 
-Main then calls upon the menu manager which will handle user control. (will be linked when page is created)
+-Main then calls upon the menu manager which will handle user control. (will be linked when page is created)
 
-Lastly, main saves program data to default file before exiting.
-- we need to discuss if this is appended or overwritten
-- in case of overwritten do we use this file as default input file next time?
+-Lastly, main saves program data to default file before exiting.
+-- we need to discuss if this is appended or overwritten
+-- in case of overwritten do we use this file as default input file next time?
 
 Back to [Design](../wiki/Program-Design).
