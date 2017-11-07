@@ -21,7 +21,7 @@ main() {
   
     vector<string> fileLines; // might need to replace with our own linked list template   
 
-    int[] *hashtable = NULL;  
+    int * hashtable = NULL;  
 
     bst primary, secondary;  
 
